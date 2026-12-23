@@ -1,0 +1,130 @@
+# probe de entorno en GitHub Actions, escrito por el propio runner
+fecha_utc: 2026-12-23T23:28:35Z
+repo: gatehot59-star/corpus-docs-trigger-lab
+repo_privado: false
+run_id: 51463650207  run_attempt: 1
+commit: 667907424c73917923770cfa42da54c831a161ab
+evento: push
+instrumento_url: https://raw.githubusercontent.com/gatehot59-star/drosophila-fep-connectome/titan/twohop-nulls/tools/probe_maquina.py
+instrumento_git_blob_sha: b58a2bc76caae52541a111f287ea7150e2952e3e
+instrumento_git_blob_sha_esperado: b58a2bc76caae52541a111f287ea7150e2952e3e
+instrumento_sha256: 483751bba71926c0db880127960e0b1b9bbe383489652b43483b7553c78551e7
+===== IDENTIDAD =====
+hostname   : runnervmee2he
+platform   : Linux-7.0.0-1024-azure-x86_64-with-glibc2.43
+machine    : x86_64
+python     : 3.14.4 (/usr/bin/python3)
+uid/gid    : 1001/1001
+GITHUB_ACTIONS: true
+RUNNER_OS  : Linux
+RUNNER_ARCH: X64
+ImageOS    : ubuntu26
+ImageVersion: 20261214.36.1
+ANDROID_HOME: /usr/local/lib/android/sdk
+
+===== HARDWARE MEDIDO =====
+cpu_count  : 4
+cpu_model  : AMD EPYC 9V74 80-Core Processor
+MemTotal   : 16366600 kB
+MemAvailable: 15018200 kB
+MemFree    : 13694500 kB
+SwapTotal  : 3145724 kB
+loadavg    : 1.60 0.38 0.13 1/276 2126
+uptime_min : 0.4
+disco /           total=  144.3 GB libre=   85.9 GB
+disco /tmp        total=  144.3 GB libre=   85.9 GB
+disco /home/runner total=  144.3 GB libre=   85.9 GB
+
+===== BINARIOS (OK / FALTA) =====
+OK    gcc                    /usr/bin/gcc
+OK    cc                     /usr/bin/cc
+OK    g++                    /usr/bin/g++
+OK    gfortran               /usr/bin/gfortran
+OK    clang                  /usr/bin/clang
+OK    git                    /usr/bin/git
+OK    ps                     /usr/bin/ps
+OK    pgrep                  /usr/bin/pgrep
+OK    top                    /usr/bin/top
+OK    free                   /usr/bin/free
+OK    lsof                   /usr/bin/lsof
+OK    docker                 /usr/bin/docker
+OK    podman                 /usr/bin/podman
+OK    buildah                /usr/bin/buildah
+OK    skopeo                 /usr/bin/skopeo
+OK    gradle                 /usr/bin/gradle
+OK    java                   /usr/bin/java
+OK    javac                  /usr/bin/javac
+OK    kotlinc                /usr/bin/kotlinc
+OK    cmake                  /usr/local/bin/cmake
+OK    ninja                  /usr/local/bin/ninja
+OK    bazel                  /usr/local/bin/bazel
+OK    make                   /usr/bin/make
+OK    jq                     /usr/bin/jq
+OK    yq                     /usr/bin/yq
+OK    gh                     /usr/bin/gh
+OK    unzip                  /usr/bin/unzip
+OK    zip                    /usr/bin/zip
+OK    wget                   /usr/bin/wget
+OK    curl                   /usr/bin/curl
+OK    less                   /usr/bin/less
+OK    rsync                  /usr/bin/rsync
+OK    sqlite3                /usr/bin/sqlite3
+OK    psql                   /usr/bin/psql
+OK    mysql                  /usr/bin/mysql
+OK    google-chrome          /usr/bin/google-chrome
+OK    chromium               /usr/bin/chromium
+OK    firefox                /usr/bin/firefox
+OK    chromedriver           /usr/bin/chromedriver
+OK    geckodriver            /usr/bin/geckodriver
+OK    aws                    /usr/local/bin/aws
+OK    az                     /usr/bin/az
+OK    gcloud                 /usr/bin/gcloud
+OK    helm                   /usr/local/bin/helm
+OK    kubectl                /usr/bin/kubectl
+OK    minikube               /usr/local/bin/minikube
+FALTA pulumi                
+OK    packer                 /usr/local/bin/packer
+OK    ansible                /opt/pipx_bin/ansible
+FALTA terraform             
+OK    cargo                  /home/runner/.cargo/bin/cargo
+OK    rustc                  /home/runner/.cargo/bin/rustc
+OK    node                   /usr/local/bin/node
+OK    npm                    /usr/local/bin/npm
+OK    python3                /usr/bin/python3
+OK    pip3                   /usr/bin/pip3
+FALTA uv                    
+FALTA nvidia-smi            
+FALTA xtensa-esp32-elf-gcc  
+FALTA riscv32-esp-elf-gcc   
+FALTA qemu-system-arm       
+--- presentes: 54 de 61 ---
+
+===== MODULOS DE PYTHON =====
+FALTA numpy        ModuleNotFoundError
+FALTA scipy        ModuleNotFoundError
+FALTA pandas       ModuleNotFoundError
+FALTA pyarrow      ModuleNotFoundError
+FALTA matplotlib   ModuleNotFoundError
+FALTA networkx     ModuleNotFoundError
+FALTA psutil       ModuleNotFoundError
+OK    requests     2.32.5
+FALTA cupy         ModuleNotFoundError
+FALTA dulwich      ModuleNotFoundError
+FALTA arcengine    ModuleNotFoundError
+FALTA sklearn      ModuleNotFoundError
+
+===== VERSIONES EJECUTADAS =====
+gcc     : gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+git     : git version 2.56.1
+docker  : Docker version 29.4.2, build 055a478
+java    : openjdk version "25.0.5.1" 2026-11-17 LTS
+cmake   : cmake version 4.5.1
+gh      : gh version 2.107.0 (2026-12-10)
+node    : v24.24.0
+
+===== PARALELISMO REAL =====
+1 tarea en serie      : 0.157 s
+4 tareas en paralelo : 0.369 s
+speedup vs 4 en serie: 1.70x
+throughput            : 21.67 M iter/s
+exit_probe: 0
